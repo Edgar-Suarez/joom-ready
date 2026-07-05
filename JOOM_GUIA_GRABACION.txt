@@ -1,0 +1,166 @@
+════════════════════════════════════════════════════════════════════════════
+                        GUÍA DE GRABACIÓN - JOOM
+════════════════════════════════════════════════════════════════════════════
+
+📍 DÓNDE SE GUARDAN LOS VIDEOS
+════════════════════════════════════════════════════════════════════════════
+
+Los videos se guardan automáticamente en:
+  ~/Videos/
+
+Ruta completa: /Users/papa/Videos/
+
+Puedes ver los videos:
+  1. Abre Finder
+  2. Ve a Videos (o Vídeos en español)
+  3. Busca archivos .mp4 con fecha reciente
+
+
+════════════════════════════════════════════════════════════════════════════
+🎬 CÓMO GRABAR - PASO A PASO
+════════════════════════════════════════════════════════════════════════════
+
+PASO 1: Abrir la aplicación
+  $ npm start
+  ✓ Se abre la ventana del Panel de Control
+
+PASO 2: Configurar (en el Panel de Control)
+  • Modo: elige entre pantalla completa, reel vertical o podcast
+  • Pantalla: selecciona qué pantalla grabar
+  • Cámara: elige la forma de la webcam (círculo, elipse, etc.)
+  • Calidad: 720p, 1080p, 1080p60 o 1440p
+  • Audio: micrófono (obligatorio) + audio del sistema (opcional)
+
+PASO 3: Iniciar grabación
+  Haz clic en el botón ROJO "●" (Grabar) en la parte superior-izquierda
+  
+  NOTA IMPORTANTE:
+  ⚠️  Cuando empieza la grabación, aparece una BARRA FLOTANTE
+  ⚠️  Esta barra tiene los botones: PAUSAR y DETENER
+  ⚠️  El Panel de Control se oculta (para no grabarlo)
+
+PASO 4: Controles durante la grabación
+  
+  En la BARRA FLOTANTE verás:
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ⏱ 00:00     ║ ⏸ Pausar  │  ⊡ Detener  │ ✏️ Anotaciones  │
+  └─────────────────────────────────────────────────────────────┘
+
+  O usa ATAJOS DE TECLADO:
+  • Ctrl+Shift+P  → Pausar/Reanudar
+  • Ctrl+Shift+R  → Detener grabación (ESTO guarda el video)
+  • Ctrl+Shift+A  → Mostrar/ocultar herramientas de anotación
+  • Ctrl+Shift+L  → Láser puntero
+  • Ctrl+Shift+C  → Confeti 🎉
+
+PASO 5: Detener la grabación
+  Haz clic en el botón ⊡ (Detener) EN LA BARRA FLOTANTE
+  
+  O presiona: Ctrl+Shift+R
+  
+  ⚠️  IMPORTANTE: Esto abrirá un diálogo para guardar el archivo
+
+PASO 6: Guardar el video
+  Se abrirá una ventana de guardado
+  • Elige dónde guardarlo (por defecto: ~/Videos/)
+  • Dale un nombre al video
+  • Haz clic en "Guardar"
+  
+  ✓ El video se guardará como .mp4 (listo para web)
+
+
+════════════════════════════════════════════════════════════════════════════
+🎨 ANOTACIONES DURANTE LA GRABACIÓN
+════════════════════════════════════════════════════════════════════════════
+
+Mientras grabas, puedes añadir anotaciones:
+
+En la BARRA FLOTANTE, haz clic en "✏️ Anotaciones" para ver:
+
+  ⦿  Láser puntero (punto rojo que se mueve)
+  ▭  Rectángulos
+  ➜  Flechas
+  ①  Números (con círculo de fondo)
+  🎉 Confeti
+
+Controla:
+  • Color: clickea el color que quieras (10 colores disponibles)
+  • Grosor: línea fina o línea gruesa
+  • Borrar: botón de basura para limpiar todas las anotaciones
+
+
+════════════════════════════════════════════════════════════════════════════
+⌨️  ATAJOS DE TECLADO RÁPIDOS
+════════════════════════════════════════════════════════════════════════════
+
+GRABACIÓN:
+  Ctrl+Shift+R  →  Grabar / Detener (guardar)
+  Ctrl+Shift+P  →  Pausar / Reanudar
+
+ANOTACIONES:
+  Ctrl+Shift+A  →  Mostrar/ocultar panel de anotaciones
+  Ctrl+Shift+L  →  Láser puntero ON/OFF
+  Ctrl+Shift+C  →  Confeti 🎉
+
+
+════════════════════════════════════════════════════════════════════════════
+❓ PREGUNTAS FRECUENTES
+════════════════════════════════════════════════════════════════════════════
+
+P: No veo la barra de grabación
+R: Después de hacer clic en "● Grabar", aparece una barra pequeña
+   en la pantalla. Podría estar:
+   • En la parte inferior izquierda
+   • En la parte superior
+   • En una pantalla secundaria (si tienes múltiples pantallas)
+
+P: ¿Dónde está el botón pausar?
+R: En la BARRA FLOTANTE que aparece DURANTE la grabación.
+   Panel de Control → desaparece mientras grabas
+   Barra de Grabación → aparece con controles (⏸ Pausar, ⊡ Detener)
+
+P: ¿El audio se incluye en el video?
+R: Sí, automáticamente. Graba micrófono + (opcionalmente) audio del sistema.
+
+P: ¿Puedo editar el video después?
+R: Los videos se guardan como MP4 H.264 con audio AAC.
+   Puedes editarlos con cualquier editor de video (Final Cut Pro,
+   Adobe Premiere, DaVinci Resolve, etc.)
+
+P: ¿Dónde están los atajos exactamente?
+R: Los atajos de teclado funcionan en cualquier momento durante la grabación.
+   No tienes que hacer clic en nada, solo presiona las teclas.
+
+
+════════════════════════════════════════════════════════════════════════════
+💾 GESTIÓN DE ARCHIVOS
+════════════════════════════════════════════════════════════════════════════
+
+Carpeta de videos: ~/Videos/
+  (También puedes elegir otra carpeta en el diálogo de guardado)
+
+Formato: .mp4 (H.264 + AAC audio, optimizado para web)
+Tamaño aproximado: depende de la duración y calidad
+  • 720p 30fps:  ~50 MB por minuto
+  • 1080p 30fps: ~100 MB por minuto
+  • 1080p 60fps: ~200 MB por minuto
+  • 1440p 30fps: ~150 MB por minuto
+
+Compresión: ffmpeg automáticamente comprime y prepara el video para web
+
+
+════════════════════════════════════════════════════════════════════════════
+🔍 PRÓXIMA VEZ QUE GRABES
+════════════════════════════════════════════════════════════════════════════
+
+1. Ejecuta: npm start
+2. Configura (o deja defaults)
+3. Haz clic en "● Grabar" (botón rojo)
+4. Busca la BARRA FLOTANTE en la pantalla
+5. Usa Ctrl+Shift+P para pausar, Ctrl+Shift+R para detener
+6. Guarda el archivo cuando te pida
+
+¡Listo! El video estará en ~/Videos/
+
+
+════════════════════════════════════════════════════════════════════════════

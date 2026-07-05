@@ -1,0 +1,92 @@
+════════════════════════════════════════════════════════════════════════════
+                    CAMBIOS DE DEBUGGING - JOOM
+════════════════════════════════════════════════════════════════════════════
+
+FECHA: 2026-07-05
+MOTIVO: Problema - Botón no grababa, sin mensajes de error
+
+════════════════════════════════════════════════════════════════════════════
+ARCHIVOS MODIFICADOS
+════════════════════════════════════════════════════════════════════════════
+
+1. renderer/control.js (líneas 360-397)
+   ✅ Cambio: Envuelto el event listener de startBtn en try/catch
+   ✅ Añadido: console.log() para seguimiento
+   ✅ Añadido: setStatus() para mostrar estado en la UI
+   ✅ Benefit: Ahora verás mensajes de error si algo falla
+
+   NUEVO FLUJO:
+   1. "Iniciando en 3 segundos..." (mientras espera countdown)
+   2. "Grabando..." (cuando empieza)
+   3. Si error: "Error: [mensaje específico]"
+
+2. main.js (líneas 706-767)
+   ✅ Cambio: Envuelto ipcMain.handle('start-recording') en try/catch
+   ✅ Añadido: console.log() detallados en cada paso
+   ✅ Benefit: Ahora se registran todos los errores en la consola
+
+   LOGGING:
+   • [start-recording] Iniciando... (con modo y dispositivos)
+   • [start-recording] Creando barra de grabación...
+   • [start-recording] Barra creada: true/false
+   • [start-recording] Enviando begin-recording al recorder
+   • [start-recording] ✅ Completado exitosamente
+   • [start-recording] ❌ Error: [detalle]
+
+════════════════════════════════════════════════════════════════════════════
+CÓMO PROBAR
+════════════════════════════════════════════════════════════════════════════
+
+1. La aplicación ya está reiniciada con los cambios
+
+2. Haz clic en el botón MORADO "●" (Grabar)
+
+3. DEBERÍAS VER:
+   ✅ Texto en pantalla: "Iniciando en 3 segundos..."
+   ✅ Countdown: 3, 2, 1...
+   ✅ Luego: "Grabando..." (si es exitoso)
+   ❌ O: "Error: [mensaje específico]" (si falla)
+
+4. SI VES ERROR:
+   • Nota el mensaje exacto
+   • Reporta qué dice
+   • Eso nos dirá exactamente dónde falla
+
+
+════════════════════════════════════════════════════════════════════════════
+MENSAJES DE ERROR POSIBLES
+════════════════════════════════════════════════════════════════════════════
+
+Si ves alguno de estos, reporta:
+
+• "Error: Recorder window failed" → Problema creando la ventana de grabación
+• "Error: Permission denied" → Falta permiso de cámara o pantalla
+• "Error: TIMEOUT" → Algo tardó demasiado
+• "Error: Invalid device" → Cámara/micrófono no encontrado
+• Cualquier otro mensaje → Error desconocido (reportar completo)
+
+
+════════════════════════════════════════════════════════════════════════════
+TAMBIÉN PUEDES VER LOGS EN LA CONSOLA
+════════════════════════════════════════════════════════════════════════════
+
+Si abres DevTools (Cmd+Option+I):
+• Console tab → Verás los console.log() con prefijo [start-recording]
+• Verás exactamente qué paso falla
+
+════════════════════════════════════════════════════════════════════════════
+RESUMEN DE CAMBIOS
+════════════════════════════════════════════════════════════════════════════
+
+ANTES:
+- Botón sin respuesta visible
+- Errores ocultos
+- Usuario sin idea de qué falla
+
+DESPUÉS:
+- Mensajes claros en la UI
+- Errores mostrados al usuario
+- Logs detallados en consola
+- Fácil de diagnosticar qué falla
+
+════════════════════════════════════════════════════════════════════════════
